@@ -35,7 +35,7 @@ java {
 
 application {
     // Define the main class for the application.
-    mainClass = "pbodatabase.App"
+    mainClass = "ppbouts.App"
 }
 
 tasks.named<Test>("test") {
